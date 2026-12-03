@@ -1,4 +1,4 @@
-cmake_minimum_required(VERSION 4.3)
+cmake_minimum_required(VERSION 4.5)
 project(nodexp VERSION 22.19.0)
 # https://nodejs.org/dist/v22.19.0/SHASUMS256.txt
 set(SHA256_win64 ea3fad0e67a991d8477d8c01344b56e69c676ccb733f065b22436994b1253f86) # node-v22.19.0-win-x64.zip
